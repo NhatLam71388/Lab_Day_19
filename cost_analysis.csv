@@ -1,0 +1,17 @@
+metric,value
+Documents / chunks processed,6 docs / 116 chunks
+Embedding model (Flat RAG),"all-MiniLM-L6-v2 (local, free)"
+LLM model,openrouter:openai/gpt-oss-20b:free
+--- GRAPH BUILD (extraction) ---,
+  LLM calls,18
+  Prompt tokens,9439
+  Completion tokens,9315
+  Total tokens,18754
+  Avg tokens / chunk,161.7
+  Cost (USD),$0.0000
+  Wall-clock time,326.7s
+--- WHOLE NOTEBOOK (LLM total) ---,
+  Total LLM calls,61
+  Total tokens,70788
+  Total cost (USD),$0.0000
+  Total LLM time,766.4s
